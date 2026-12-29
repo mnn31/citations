@@ -1,0 +1,42 @@
+# Preprints that cite my work
+
+I am Manan Gupta, a high school senior. I work on explicit bounds for mathematical constants, mostly for the [optimization constants table](https://teorth.github.io/optimizationproblems/) maintained by Terence Tao and contributors, and on Erdős problems.
+
+This page lists 17 preprints by 11 other authors or groups that cite that work.
+
+## Preprints that build on my results
+
+| Preprint | What it uses | Where I am cited |
+|---|---|---|
+| Hazenix project, [A lower bound for the planar Euclidean minimum spanning tree constant](https://github.com/Hazenix/planar-emst-lower-bound/blob/95daae7b4116cea07e00788a0b02ec0b42602338/paper/main.pdf) (29 Dec 2026) | Starts from Eriksson's decomposition and my ordered search, and improves my bound | Ref. [6] |
+| Zi-Ning Ye, [Component-count lower bounds for the three-dimensional random Euclidean MST and Steiner tree constants](https://doi.org/10.5281/zenodo.25747602) (version 2, 29 Dec 2026) | Extends my certificate and reruns my programs | Abstract, ref. [4] |
+| Zi-Ning Ye, [Ordered components and lower bounds for planar random Euclidean trees](https://doi.org/10.5281/zenodo.25751914) (29 Dec 2026) | Adds new terms to my bound | Ref. [2] |
+| Andrew Schoen, [Rope per crossing in alternating knots](https://github.com/andrewaschoen/alternating-ropelength-22b/blob/main/22b-revision-3.pdf) (revision 3, 29 Dec 2026) | Improves the grid argument for knots of Varlamov and me | Ref. [3] |
+| Ali Uyar, [Weighted erasures and the three-sunflower-free capacity](https://doi.org/10.5281/zenodo.25246624) (15 Dec 2026) | Uses my integer labels for a building block due to Du, and improves my bound | Ref. [10] |
+| Reid Ryo Kawane, [An algebraic S5/A5 parity-conjugation construction for the Erdős–Szemerédi 3-sunflower-free capacity](https://doi.org/10.5281/zenodo.25244557) (15 Dec 2026) | Starts from a scaffold shared by Du, Fultz and me, and improves my bound | Ref. [GuptaC492026] |
+| DotCSV, [Countable chromatic incompactness for graphs on ℵ₂ vertices](https://github.com/dotcsv/ErdosProblems/blob/efbf9a1aee8aa74fde1d88ffca8554f38b807448/problems/919/paper.pdf) (20 Dec 2026) | Includes my transfer step for Erdős problem 919 | Section 5, ref. [G] |
+
+## Preprints that compare with my results
+
+| Preprint | Which result of mine | Where I am cited |
+|---|---|---|
+| Lluis Eriksson, [A lower bound for the three-dimensional Euclidean travelling salesman constant](https://airr.science/papers/ARR-2026-2MP4FCHQE2919B2G/) (27 Dec 2026) | 3D travelling salesman lower bound | Ref. [7] |
+| Lluis Eriksson, [A lower bound for the three-dimensional Euclidean minimum spanning tree constant](https://airr.science/papers/ARR-2026-5214C3DYSC8XNA3W/) (27 Dec 2026) | 3D spanning tree lower bound | Ref. [5] |
+| Hazenix project, [Lower bounds for three-dimensional random Euclidean spanning and Steiner trees](https://hexagonmath.org/2612.10353) (28 Dec 2026) | 3D spanning tree lower bound | Ref. [8] |
+| Zi-Ning Ye, [Lower bounds for random Euclidean minimum matching in dimensions two and three](https://doi.org/10.5281/zenodo.25748566) (29 Dec 2026) | 3D matching lower bound | Ref. [5] |
+| Thomas Shanahan, [Lower bounds for the Ramsey multiplicity of complete graphs](https://hexagonmath.org/2612.07944) (23 Dec 2026) | Ramsey multiplicity of K₇ | Ref. [12] |
+| Adam Benenson, [Marked cliques and the Ramsey multiplicity of K₇](https://doi.org/10.5281/zenodo.25583004) (Dec 2026) | Ramsey multiplicity of K₇ | Ref. [8] |
+| Nakul Tiruviluamala, [A zero-float Edmonds 3-vertex blossom lower bound for the three-dimensional random Euclidean minimum matching constant](https://github.com/theslyprofessor/c113b-3d-matching-blossom-2026/blob/e9e4c0421a2faea55eede4c491ec51906156285f/proof.pdf) (29 Dec 2026) | 3D matching lower bound, which it improves | Abstract, ref. [3] |
+| DotCSV, [Countable chromatic incompactness at ℵ_ω+1](https://github.com/dotcsv/ErdosProblems/blob/efbf9a1aee8aa74fde1d88ffca8554f38b807448/problems/918/paper.pdf) (20 Dec 2026) | Reduction for Erdős problem 919 | Ref. [G] |
+| Juan Rusakiewicz Serna, [Translations of sums of two squares and sparse changes of prime partitions](https://github.com/jrusakie/erdos-675/blob/5894d927f5795fdaa49517155d4dd8c79fbf459b/675.pdf) (22 Dec 2026) | Conic bound and shifts for Erdős problem 675 | Ref. [4] |
+| Juan Rusakiewicz Serna, [How far can rational identities on Pell conics translate sums of two squares?](https://github.com/jrusakie/erdos-675/blob/5894d927f5795fdaa49517155d4dd8c79fbf459b/675-conic.pdf) (23 Dec 2026) | Polynomial shifts for Erdős problem 675 | Ref. [1] |
+
+## The work they cite
+
+- [Random Euclidean constants in three dimensions](https://github.com/mnn31/random-euclidean-constants-3d): spanning trees, Steiner trees, matching and the travelling salesman problem
+- [Planar Euclidean spanning tree constant](https://github.com/mnn31/euclidean-mst-constant)
+- [Ropelength of knots](https://github.com/mnn31/ropelength-arc-index)
+- [Sunflower-free capacity](https://github.com/mnn31/sunflower-49a)
+- [Ramsey multiplicity of K₇](https://github.com/mnn31/ramsey-89d)
+- [Erdős problem 919](https://github.com/mnn31/erdos-919-palomar)
+- [Notes on Erdős problems](https://github.com/mnn31/erdos-notes), including problem 675
