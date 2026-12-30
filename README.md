@@ -2,7 +2,7 @@
 
 I am Manan Gupta, a high school senior. I work on explicit bounds for mathematical constants, mostly for the [optimization constants table](https://teorth.github.io/optimizationproblems/) maintained by Terence Tao and contributors, and on Erdős problems.
 
-This page lists 19 preprints by 13 other authors or groups that cite that work.
+This page lists 20 preprints by 14 other authors or groups that cite that work.
 
 ## Preprints that build on my results
 
@@ -11,6 +11,7 @@ This page lists 19 preprints by 13 other authors or groups that cite that work.
 | Hazenix project, [A lower bound for the planar Euclidean minimum spanning tree constant](https://github.com/Hazenix/planar-emst-lower-bound/blob/95daae7b4116cea07e00788a0b02ec0b42602338/paper/main.pdf) (29 Dec 2026) | Starts from Eriksson's decomposition and my ordered search, and improves my bound | Ref. [6] |
 | Zi-Ning Ye, [Component-count lower bounds for the three-dimensional random Euclidean MST and Steiner tree constants](https://doi.org/10.5281/zenodo.25747602) (version 2, 29 Dec 2026) | Extends my certificate and reruns my programs | Abstract, ref. [4] |
 | Zi-Ning Ye, [Ordered components and lower bounds for planar random Euclidean trees](https://doi.org/10.5281/zenodo.25751914) (29 Dec 2026) | Adds new terms to my bound | Ref. [2] |
+| Kenny Choi, [Lens volumes and shell averages for random Euclidean minimum spanning trees](https://doi.org/10.5281/zenodo.25720198) (version 1.1, 28 Dec 2026) | Adds new terms to my planar spanning tree bound, which gives a better bound if mine holds | Part I and Part IV.3 (paragraph "Gupta") |
 | Andrew Schoen, [Rope per crossing in alternating knots](https://github.com/andrewaschoen/alternating-ropelength-22b/blob/main/22b-revision-3.pdf) (revision 3, 29 Dec 2026) | Improves the grid argument for knots of Varlamov and me | Ref. [3] |
 | Ali Uyar, [Weighted erasures and the three-sunflower-free capacity](https://doi.org/10.5281/zenodo.25246624) (15 Dec 2026) | Uses my integer labels for a building block due to Du, and improves my bound | Ref. [10] |
 | Reid Ryo Kawane, [An algebraic S5/A5 parity-conjugation construction for the Erdős–Szemerédi 3-sunflower-free capacity](https://doi.org/10.5281/zenodo.25244557) (15 Dec 2026) | Starts from a scaffold shared by Du, Fultz and me, and improves my bound | Ref. [GuptaC492026] |
