@@ -2,7 +2,7 @@
 
 I am Manan Gupta, a high school senior. I work on explicit bounds for mathematical constants, mostly for the [optimization constants table](https://teorth.github.io/optimizationproblems/) maintained by Terence Tao and contributors, and on Erdős problems.
 
-This page lists 21 preprints by 14 other authors or groups that cite that work.
+This page lists 22 preprints by 15 other authors or groups that cite that work.
 
 ## Preprints that build on my results
 
@@ -18,6 +18,7 @@ This page lists 21 preprints by 14 other authors or groups that cite that work.
 | DotCSV, [Countable chromatic incompactness for graphs on ℵ₂ vertices](https://github.com/dotcsv/ErdosProblems/blob/efbf9a1aee8aa74fde1d88ffca8554f38b807448/problems/919/paper.pdf) (20 Dec 2026) | Includes my transfer step for Erdős problem 919 | Section 5, ref. [G] |
 | Johannes Gast, [Counting repeated exclusions and pricing odd triples in random Euclidean matching](https://github.com/jg-codes/random-euclidean-matching/tree/9e25e72cd1e68761b2b48afc1b92edb37416e3c7) (30 Dec 2026) | Names my adaptation of Eriksson's matching bound to three dimensions among the work it builds on, and improves my bound | Prior work section |
 | Johannes Gast, [An ordered Poisson argument for lower bounds on random Euclidean matching](https://github.com/jg-codes/random-euclidean-matching/tree/1c5c59bf62e9f159b5d1e90e9112a058f1616f49/v2) (30 Dec 2026) | Names the same adaptation among the work it builds on, with stronger bounds in two and three dimensions | "Prior work and comparison" section |
+| Theo Coleman, [Zero-float certified lower bound for the three-dimensional Beardwood-Halton-Hammersley TSP constant](https://github.com/c1theo/c12b-bhh-tsp-3d-certificate/blob/02f2de78781030d0c4c4b75dbf05e9b63aea8704/PREPRINT.pdf) (27 Dec 2026) | Takes my lower bound for the 3D travelling salesman problem as the starting point, swaps in a larger family of triangles, and improves my bound | Abstract, ref. [3] |
 
 ## Preprints that compare with my results
 
