@@ -2,7 +2,7 @@
 
 I am Manan Gupta, a high school senior. I work on explicit bounds for mathematical constants, mostly for the [optimization constants table](https://teorth.github.io/optimizationproblems/) maintained by Terence Tao and contributors, and on Erdős problems.
 
-This page lists 20 preprints by 14 other authors or groups that cite that work.
+This page lists 21 preprints by 14 other authors or groups that cite that work.
 
 ## Preprints that build on my results
 
@@ -17,6 +17,7 @@ This page lists 20 preprints by 14 other authors or groups that cite that work.
 | Reid Ryo Kawane, [An algebraic S5/A5 parity-conjugation construction for the Erdős–Szemerédi 3-sunflower-free capacity](https://doi.org/10.5281/zenodo.25244557) (15 Dec 2026) | Starts from a scaffold shared by Du, Fultz and me, and improves my bound | Ref. [GuptaC492026] |
 | DotCSV, [Countable chromatic incompactness for graphs on ℵ₂ vertices](https://github.com/dotcsv/ErdosProblems/blob/efbf9a1aee8aa74fde1d88ffca8554f38b807448/problems/919/paper.pdf) (20 Dec 2026) | Includes my transfer step for Erdős problem 919 | Section 5, ref. [G] |
 | Johannes Gast, [Counting repeated exclusions and pricing odd triples in random Euclidean matching](https://github.com/jg-codes/random-euclidean-matching/tree/9e25e72cd1e68761b2b48afc1b92edb37416e3c7) (30 Dec 2026) | Names my adaptation of Eriksson's matching bound to three dimensions among the work it builds on, and improves my bound | Prior work section |
+| Johannes Gast, [An ordered Poisson argument for lower bounds on random Euclidean matching](https://github.com/jg-codes/random-euclidean-matching/tree/1c5c59bf62e9f159b5d1e90e9112a058f1616f49/v2) (30 Dec 2026) | Names the same adaptation among the work it builds on, with stronger bounds in two and three dimensions | "Prior work and comparison" section |
 
 ## Preprints that compare with my results
 
