@@ -2,7 +2,7 @@
 
 I am Manan Gupta, a high school senior. I work on explicit bounds for mathematical constants, mostly for the [optimization constants table](https://teorth.github.io/optimizationproblems/) maintained by Terence Tao and contributors, and on Erdős problems.
 
-This page lists 18 preprints by 12 other authors or groups that cite that work.
+This page lists 19 preprints by 13 other authors or groups that cite that work.
 
 ## Preprints that build on my results
 
@@ -29,6 +29,7 @@ This page lists 18 preprints by 12 other authors or groups that cite that work.
 | Adam Benenson, [Marked cliques and the Ramsey multiplicity of K₇](https://doi.org/10.5281/zenodo.25583004) (Dec 2026) | Ramsey multiplicity of K₇ | Ref. [8] |
 | Nakul Tiruviluamala, [A zero-float Edmonds 3-vertex blossom lower bound for the three-dimensional random Euclidean minimum matching constant](https://github.com/theslyprofessor/c113b-3d-matching-blossom-2026/blob/e9e4c0421a2faea55eede4c491ec51906156285f/proof.pdf) (29 Dec 2026) | 3D matching lower bound, which it improves | Abstract, ref. [3] |
 | DotCSV, [Countable chromatic incompactness at ℵ_ω+1](https://github.com/dotcsv/ErdosProblems/blob/efbf9a1aee8aa74fde1d88ffca8554f38b807448/problems/918/paper.pdf) (20 Dec 2026) | Reduction for Erdős problem 919 | Ref. [G] |
+| Bennet Luis Koch, [Two edges share at least half their vertices](https://doi.org/10.5281/zenodo.25683754) (version 2, 27 Dec 2026) | Erdős problem 836: says I settled the odd case r ≥ 5 for finite families before the first version of that paper | Introduction, ref. [5] |
 | Juan Rusakiewicz Serna, [Translations of sums of two squares and sparse changes of prime partitions](https://github.com/jrusakie/erdos-675/blob/5894d927f5795fdaa49517155d4dd8c79fbf459b/675.pdf) (22 Dec 2026) | Conic bound and shifts for Erdős problem 675 | Ref. [4] |
 | Juan Rusakiewicz Serna, [How far can rational identities on Pell conics translate sums of two squares?](https://github.com/jrusakie/erdos-675/blob/5894d927f5795fdaa49517155d4dd8c79fbf459b/675-conic.pdf) (23 Dec 2026) | Polynomial shifts for Erdős problem 675 | Ref. [1] |
 
@@ -40,4 +41,5 @@ This page lists 18 preprints by 12 other authors or groups that cite that work.
 - [Sunflower-free capacity](https://github.com/mnn31/sunflower-49a)
 - [Ramsey multiplicity of K₇](https://github.com/mnn31/ramsey-89d)
 - [Erdős problem 919](https://github.com/mnn31/erdos-919-palomar)
+- [Erdős problem 836](https://github.com/google-deepmind/formal-conjectures/pull/8265)
 - [Notes on Erdős problems](https://github.com/mnn31/erdos-notes), including problem 675
