@@ -2,7 +2,7 @@
 
 I am Manan Gupta, a high school senior. I work on explicit bounds for mathematical constants, mostly for the [optimization constants table](https://teorth.github.io/optimizationproblems/) maintained by Terence Tao and contributors, and on Erdős problems.
 
-This page lists 24 preprints by 15 other authors or groups that cite that work.
+This page lists 25 preprints by 15 other authors or groups that cite that work.
 
 ## Preprints that build on my results
 
@@ -19,6 +19,7 @@ This page lists 24 preprints by 15 other authors or groups that cite that work.
 | Johannes Gast, [Counting repeated exclusions and pricing odd triples in random Euclidean matching](https://github.com/jg-codes/random-euclidean-matching/tree/9e25e72cd1e68761b2b48afc1b92edb37416e3c7) (30 Dec 2026) | Names my adaptation of Eriksson's matching bound to three dimensions among the work it builds on, and improves my bound | Prior work section |
 | Johannes Gast, [An ordered Poisson argument for lower bounds on random Euclidean matching](https://github.com/jg-codes/random-euclidean-matching/tree/1c5c59bf62e9f159b5d1e90e9112a058f1616f49/v2) (30 Dec 2026) | Names the same adaptation among the work it builds on, with stronger bounds in two and three dimensions | "Prior work and comparison" section |
 | Johannes Gast, [How often can a ball cut a tree?](https://github.com/jg-codes/random-euclidean-steiner/blob/86e665a01011b3bf9267f0cfce7050e4962b2905/junction.pdf) (1 Jan 2027) | Uses a short version of a test by Eriksson and me in its lower bound for planar Steiner trees, and gives a better bound under extra assumptions | Section 4, ref. [6] |
+| Johannes Gast, [Who can be a neighbor? Lower bounds for random Euclidean matching in two and three dimensions](https://github.com/jg-codes/random-euclidean-matching/tree/171348635c0d77a85ebd902d418b3d55e240cf69/v3) (1 Jan 2027) | Uses my planar matching proof and its numbers as direct inputs, and gives a better bound under extra assumptions | "Prior work and attribution" section of EVIDENCE.md |
 | Theo Coleman, [Zero-float certified lower bound for the three-dimensional Beardwood-Halton-Hammersley TSP constant](https://github.com/c1theo/c12b-bhh-tsp-3d-certificate/blob/02f2de78781030d0c4c4b75dbf05e9b63aea8704/PREPRINT.pdf) (27 Dec 2026) | Takes my lower bound for the 3D travelling salesman problem as the starting point, swaps in a larger family of triangles, and improves my bound | Abstract, ref. [3] |
 
 ## Preprints that compare with my results
