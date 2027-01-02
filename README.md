@@ -2,7 +2,7 @@
 
 I am Manan Gupta, a high school senior. I work on explicit bounds for mathematical constants, mostly for the [optimization constants table](https://teorth.github.io/optimizationproblems/) maintained by Terence Tao and contributors, and on Erdős problems.
 
-This page lists 25 preprints by 15 other authors or groups that cite that work.
+This page lists 26 preprints by 16 other authors or groups that cite that work.
 
 ## Preprints that build on my results
 
@@ -21,6 +21,7 @@ This page lists 25 preprints by 15 other authors or groups that cite that work.
 | Johannes Gast, [How often can a ball cut a tree?](https://github.com/jg-codes/random-euclidean-steiner/blob/86e665a01011b3bf9267f0cfce7050e4962b2905/junction.pdf) (1 Jan 2027) | Uses a short version of a test by Eriksson and me in its lower bound for planar Steiner trees, and gives a better bound under extra assumptions | Section 4, ref. [6] |
 | Johannes Gast, [Who can be a neighbor? Lower bounds for random Euclidean matching in two and three dimensions](https://github.com/jg-codes/random-euclidean-matching/tree/171348635c0d77a85ebd902d418b3d55e240cf69/v3) (1 Jan 2027) | Uses my planar matching proof and its numbers as direct inputs, and gives a better bound under extra assumptions | "Prior work and attribution" section of EVIDENCE.md |
 | Theo Coleman, [Zero-float certified lower bound for the three-dimensional Beardwood-Halton-Hammersley TSP constant](https://github.com/c1theo/c12b-bhh-tsp-3d-certificate/blob/02f2de78781030d0c4c4b75dbf05e9b63aea8704/PREPRINT.pdf) (27 Dec 2026) | Takes my lower bound for the 3D travelling salesman problem as the starting point, swaps in a larger family of triangles, and improves my bound | Abstract, ref. [3] |
+| Zichao Guo, [An improved upper bound C₁₁₇ ≤ 179/125 = 1.432 for the reverse Sidorenko constant](https://github.com/guozichaolh/optimization-problems-records/blob/b456f6457c719071420b6628dfed5b3efd2aa65b/rev_sidorenko_ub_c117a/PROOF.md) (2 Jan 2027) | Follows the framework of my upper bound for the reverse Sidorenko constant with a new territory rule, and improves it | Sections 1 and 2, ref. [Gup2027-117a] |
 
 ## Preprints that compare with my results
 
@@ -47,6 +48,7 @@ This page lists 25 preprints by 15 other authors or groups that cite that work.
 - [Ropelength of knots](https://github.com/mnn31/ropelength-arc-index)
 - [Sunflower-free capacity](https://github.com/mnn31/sunflower-49a)
 - [Ramsey multiplicity of K₇](https://github.com/mnn31/ramsey-89d)
+- [Reverse Sidorenko constant](https://github.com/mnn31/reverse-sidorenko-upper-bound)
 - [Erdős problem 919](https://github.com/mnn31/erdos-919-palomar)
 - [Erdős problem 836](https://github.com/google-deepmind/formal-conjectures/pull/8265)
 - [Notes on Erdős problems](https://github.com/mnn31/erdos-notes), including problem 675
